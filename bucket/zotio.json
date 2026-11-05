@@ -1,21 +1,21 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.31.0/zotio_0.31.0_windows_amd64.zip",
+            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.32.0/zotio_0.32.0_windows_amd64.zip",
             "bin": [
                 "zotio.exe",
                 "zotio-mcp.exe"
             ],
-            "hash": "35931c11d5c47877e7cfabccbcf7946b2212c1aa71229735b8dab864f90f6f23"
+            "hash": "1a9eba277d6a2679e62541512afd00fb6bb48377458042f2e788c6b973bb967d"
         },
         "arm64": {
-            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.31.0/zotio_0.31.0_windows_arm64.zip",
+            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.32.0/zotio_0.32.0_windows_arm64.zip",
             "bin": [
                 "zotio.exe",
                 "zotio-mcp.exe"
             ],
-            "hash": "4c9409a35c1a53f5429a184a8b2339a325d251e3c500abd642ae36618768a03c"
+            "hash": "e9fa3822526281fdfe19395a46df1dc11b8b2686857e52a9f1da1c6b7ee03633"
         }
     },
     "homepage": "https://github.com/OrgMentem/zotio",
